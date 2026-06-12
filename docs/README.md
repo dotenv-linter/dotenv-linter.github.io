@@ -12,6 +12,7 @@ Dotenv-linter can [check](/usage/check) / [fix](/usage/fix) / [diff](/usage/diff
 &nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/ending_blank_line">Ending blank line</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/extra_blank_line">Extra blank line</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/incorrect_delimiter">Incorrect delimiter</a><br />
+&nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/invisible_character">Invisible character</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/key_without_value">Key without value</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/leading_character">Leading character</a><br />
 &nbsp;&nbsp;&nbsp;&nbsp;✅&nbsp;<a href="#/checks/lowercase_key">Lowercase key</a><br />
