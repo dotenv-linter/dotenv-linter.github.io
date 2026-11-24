@@ -22,6 +22,7 @@
     * [Ending blank line](checks/ending_blank_line.md)
     * [Extra blank line](checks/extra_blank_line.md)
     * [Incorrect delimiter](checks/incorrect_delimiter.md)
+    * [Invisible character](checks/invisible_character.md)
     * [Key without value](checks/key_without_value.md)
     * [Leading character](checks/leading_character.md)
     * [Lowercase key](checks/lowercase_key.md)
