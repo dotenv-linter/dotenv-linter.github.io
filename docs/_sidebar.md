@@ -16,6 +16,7 @@
     * [✅ Check](usage/check.md)
     * [🤲 Diff](usage/diff.md)
     * [🛠 Fix](usage/fix.md)
+    * [⚙️ Init](usage/init.md)
     * [🚦 Exit codes](usage/exit-codes.md)
 
 * ✅ Checks
