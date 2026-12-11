@@ -16,6 +16,7 @@
     * [✅ Check](usage/check.md)
     * [🤲 Diff](usage/diff.md)
     * [🛠 Fix](usage/fix.md)
+    * [🚦 Exit codes](usage/exit-codes.md)
 
 * ✅ Checks
     * [Duplicated key](checks/duplicated_key.md)
