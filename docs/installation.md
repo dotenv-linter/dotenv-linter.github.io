@@ -51,7 +51,7 @@ $ nix-env -iA nixpkgs.dotenv-linter
 ```bash
 $ scoop bucket add dotenv-linter https://github.com/dotenv-linter/scoop.git
 $ scoop install dotenv-linter/dotenv-linter
-````
+```
 
 #### Docker
 
