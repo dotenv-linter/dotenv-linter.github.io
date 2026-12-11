@@ -38,6 +38,7 @@
     * [CircleCI](integrations/circleci.md)
     * [GitHub Actions](integrations/github_actions.md)
     * [Mega-Linter](integrations/mega_linter.md)
+    * [Pre-commit](integrations/pre_commit.md)
     * [Reviewdog](integrations/reviewdog.md)
     * [Super-Linter](integrations/super_linter.md)
 
