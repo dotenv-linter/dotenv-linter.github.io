@@ -1,6 +1,6 @@
 # ⚙️ Config
 
-`dotenv-linter` reads project settings from an optional `dotenv-linter.toml` file in the current directory. Generate it with the `init` command and edit the options you need.
+`dotenv-linter` reads project settings from an optional `dotenv-linter.toml` file in the current directory. Generate it with the [`init`](/usage/init) command and edit the options you need.
 
 The file must start with `version = 1`.
 
