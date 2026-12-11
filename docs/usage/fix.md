@@ -45,6 +45,12 @@ FOO=foo_example
 All warnings are fixed. Total: 2
 ```
 
+#### Fixable checks
+
+`fix` runs the same checks as `check`, except schema validation: `--schema` is available only for `check`.
+
+All warnings are fixed automatically except `InvisibleCharacter`. Such warnings remain in the file and make `fix` exit with code `1`.
+
 #### Additional arguments
 
 In addition, the `fix` command supports the following list of arguments:
