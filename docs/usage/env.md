@@ -10,7 +10,7 @@ Some settings can be controlled with environment variables. They are equivalent 
 $ DOTENV_LINTER_CONFIG=./ci/dotenv-linter.toml dotenv-linter check .
 ```
 
-See [Config](/usage/config) for the config lookup order.
+For more details about the config, see the [Config](/usage/config) page.
 
 #### Ignore checks
 
