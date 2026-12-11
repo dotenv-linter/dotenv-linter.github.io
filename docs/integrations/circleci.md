@@ -14,5 +14,5 @@ jobs:
           name: Run dotenv-linter
           command: |
             wget -q -O - https://raw.githubusercontent.com/dotenv-linter/dotenv-linter/master/install.sh | sh -s
-            ./bin/dotenv-linter
+            ./bin/dotenv-linter check .
 ```
