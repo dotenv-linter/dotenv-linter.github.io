@@ -5,7 +5,7 @@
 ```bash
 $ dotenv-linter fix .
 Fixing .env
-Original file was backed up to: ".env_1601378896"
+Original file was backed up to: ".env_1601378896.bak"
 
 .env:2 DuplicatedKey: The BAR key is duplicated
 .env:3 LowercaseKey: The foo key should be in uppercase
@@ -15,7 +15,9 @@ All warnings are fixed. Total: 2
 
 #### Disable backup
 
-By default, `fix` creates backups of files. If you want to disable the backup function, use the argument `--no-backup`:
+By default, `fix` creates a backup next to the original file before modifying it. The backup name is `<file name>_<unix timestamp>.bak`, for example `.env_1601378896.bak`. A backup is only created when the file actually changes, and files ending with `.bak` are skipped by subsequent runs.
+
+If you want to disable the backup function, use the argument `--no-backup`:
 
 ```bash
 $ dotenv-linter fix --no-backup .
