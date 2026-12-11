@@ -28,6 +28,14 @@ dir2/.my-env-file:1 LowercaseKey: The bar key should be in uppercase
 Found 3 problems
 ```
 
+#### Which files are checked
+
+When a directory is passed, `check` looks for files whose names start or end with `.env`: `.env`, `.env.local`, `.env.test`, `staging.env`. Files named `.envrc` and backups ending with `.bak` are skipped.
+
+A file passed explicitly is checked even if its name does not match the `.env` pattern.
+
+Directories are scanned one level deep by default; use `--recursive` to descend into nested directories. Symbolic links to directories are not followed. The same rules apply to `fix`.
+
 #### Exclude files
 
 If you need to exclude a file from check, you can use the `--exclude FILE_PATH` argument (or its short version `-e`):
