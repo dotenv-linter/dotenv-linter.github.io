@@ -155,17 +155,3 @@ It is possible to use `export` prefix for defined variables. For example, `expor
 
 Some tools use `.env` file names but content of these files is not what `dotenv-linter` expects.<br/>
 Currently `dotenv-linter` doesn't check `.envrc` files because [direnv](https://direnv.net) uses them as bash scripts.
-
-#### Environment variables
-
-Some settings can be controlled via environment variables.
-
-* `DOTENV_LINTER_IGNORE_CHECKS` - disables checks (multiple checks are specified separated by commas):
-```bash
-$ DOTENV_LINTER_IGNORE_CHECKS=QuoteCharacter dotenv-linter check .
-```
-
-* `DOTENV_LINTER_SKIP_UPDATES` - disables checking for updates:
-```bash
-$ DOTENV_LINTER_SKIP_UPDATES=true dotenv-linter check .
-```
