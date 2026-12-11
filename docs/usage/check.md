@@ -65,6 +65,20 @@ dir2/subdir/.env:3 IncorrectDelimiter: The FOO-BAR key has incorrect delimiter
 Found 2 problems
 ```
 
+#### Standard input
+
+Pass `-` as the only file name to read `.env` content from standard input:
+
+```bash
+$ cat .env | dotenv-linter check -
+Checking <stdin>
+<stdin>:1 LowercaseKey: The foo key should be in uppercase
+
+Found 1 problem
+```
+
+`-` cannot be combined with other paths, `--exclude`, or `--recursive`.
+
 #### Ignore checks
 
 If you need to ignore some checks, you can use the `--ignore-checks CHECK_NAME` argument (or its short version `-i`):

@@ -47,6 +47,16 @@ FOO=foo_example
 All warnings are fixed. Total: 2
 ```
 
+#### Standard input
+
+`fix` also accepts `-` and writes the fixed content to `STDOUT`, while diagnostics go to `STDERR`. This makes it usable as a filter:
+
+```bash
+$ cat .env | dotenv-linter fix - > .env
+```
+
+No backup files are created when reading from standard input.
+
 #### Fixable checks
 
 `fix` runs the same checks as `check`, except schema validation: `--schema` is available only for `check`.
