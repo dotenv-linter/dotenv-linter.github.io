@@ -18,6 +18,10 @@
     * [🛠 Fix](usage/fix.md)
     * [🚦 Exit codes](usage/exit-codes.md)
 
+* ⚙️ Configuration
+    * [⚙️ Config](usage/config.md)
+    * [🔧 Environment variables](usage/env.md)
+
 * ✅ Checks
     * [Duplicated key](checks/duplicated_key.md)
     * [Ending blank line](checks/ending_blank_line.md)

@@ -144,14 +144,4 @@ Currently `dotenv-linter` doesn't check `.envrc` files because [direnv](https://
 
 #### Environment variables
 
-Some settings can be controlled via environment variables.
-
-* `DOTENV_LINTER_IGNORE_CHECKS` - disables checks (multiple checks are specified separated by commas):
-```bash
-$ DOTENV_LINTER_IGNORE_CHECKS=QuoteCharacter dotenv-linter check .
-```
-
-* `DOTENV_LINTER_SKIP_UPDATES` - disables checking for updates:
-```bash
-$ DOTENV_LINTER_SKIP_UPDATES=true dotenv-linter check .
-```
+Some settings can be controlled via [environment variables](/usage/env).
