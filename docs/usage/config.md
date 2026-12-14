@@ -23,6 +23,17 @@ version = 1
 extra-chars = ["."]
 ```
 
+#### Ignore checks
+
+`checks.ignore` disables the listed checks. It is combined with `--ignore-checks` and `DOTENV_LINTER_IGNORE_CHECKS`:
+
+```toml
+version = 1
+
+[checks]
+ignore = ["LowercaseKey", "UnorderedKey"]
+```
+
 #### Exclude files from diff
 
 `diff.exclude` accepts glob patterns. Matching files are skipped by the `diff` command:
