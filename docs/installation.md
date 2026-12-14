@@ -12,7 +12,7 @@ $ curl -sSfL https://raw.githubusercontent.com/dotenv-linter/dotenv-linter/maste
 $ curl -sSfL https://git.io/JLbXn | sh -s
 
 # Specify installation directory and version
-$ curl -sSfL https://git.io/JLbXn | sh -s -- -b usr/local/bin v2.0.0
+$ curl -sSfL https://git.io/JLbXn | sh -s -- -b usr/local/bin v4.0.0
 
 # Alpine Linux (wget)
 $ wget -q -O - https://git.io/JLbXn | sh -s
