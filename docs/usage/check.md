@@ -141,8 +141,8 @@ $ dotenv-linter check .
 
 Found 3 problems
 
-A new release of dotenv-linter is available: v3.1.0 -> v3.1.1
-https://github.com/dotenv-linter/dotenv-linter/releases/tag/v3.1.1
+A new release of dotenv-linter is available: v3.3.1 -> v4.0.0
+https://github.com/dotenv-linter/dotenv-linter/releases/tag/v4.0.0
 ```
 
 If you want to disable checking for updates, you can use the `--skip-updates` argument.
