@@ -36,7 +36,7 @@ ignore = ["LowercaseKey", "UnorderedKey"]
 
 #### Exclude files from diff
 
-`diff.exclude` accepts glob patterns. Matching files are skipped by the `diff` command:
+`diff.exclude` accepts glob patterns. Matching files are skipped by the `diff` command. Patterns are resolved relative to the config file:
 
 ```toml
 version = 1
@@ -49,7 +49,7 @@ Files passed with `diff --exclude PATH` are merged with this list.
 
 #### Ignore keys in diff
 
-`diff.exclude-keys` ignores keys in files matched by `path`. The `keys` list contains regular expressions matched against the whole key:
+`diff.exclude-keys` ignores keys in files matched by `path`. The `path` glob is resolved relative to the config file. The `keys` list contains regular expressions matched against the whole key:
 
 ```toml
 version = 1
